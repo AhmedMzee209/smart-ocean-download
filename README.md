@@ -9,3 +9,9 @@ https://github.com/AhmedMzee209/smart-ocean-download/releases/latest/download/sm
 Open the file and, if Android asks, allow "Install unknown apps".
 
 *Pakua programu ya Smart Ocean kwa simu za Android kupitia kiungo hapo juu.*
+
+## User manual / Mwongozo wa Mvuvi
+
+Printable guide in Kiswahili and English, with phone screenshots:
+[manual/smart-ocean-mwongozo-user-manual.pdf](manual/smart-ocean-mwongozo-user-manual.pdf).
+The screenshots in [manual/](manual/) use a demo account ("Mvuvi Mfano").
